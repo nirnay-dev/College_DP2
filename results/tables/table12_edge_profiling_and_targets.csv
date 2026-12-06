@@ -1,0 +1,9 @@
+Model,Nested_CV_Macro_F1_Pct,Train_Time_s,Inference_Latency_ms,Model_Size_KB,Model_Size_MB,Peak_Inference_RAM_MB,SHAP_Latency_ms,LIME_Latency_ms,Meets_F1_Optimal_gt96.5,Meets_SHAP_Optimal_lt150ms,Meets_RAM_Optimal_lt15MB
+Logistic Regression,100.0,0.0138,0.1692,1.62,0.0016,0.0241,,7.06,True,,True
+LDA,100.0,0.0018,0.1826,2.4,0.0023,0.0264,,6.39,True,,True
+SVM (RBF),100.0,0.0062,0.1979,4.66,0.0046,0.0175,,8.02,True,,True
+Random Forest,99.05,0.1217,3.5532,125.56,0.1226,0.0272,0.243,11.27,True,True,True
+Extra Trees,100.0,0.0782,3.5193,269.6,0.2633,0.0272,0.338,11.71,True,True,True
+XGBoost,99.21,0.048,0.4335,370.23,0.3616,0.009,0.9,8.02,True,True,True
+LightGBM,99.37,0.0981,0.7194,895.64,0.8747,0.0118,0.884,16.63,True,True,True
+MLP,100.0,0.233,0.2029,98.97,0.0967,0.1326,,6.91,True,,True

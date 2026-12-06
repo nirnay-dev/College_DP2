@@ -1,0 +1,11 @@
+Metric,Value
+Total Instances,630
+Total Columns,9
+Raw CSV Header Names,"sr, rr, t, lm, bo, rem, sr.1, hr, sl"
+Duplicate Header Detected,Yes ('sr' appears at col 0 and col 6 -> snoring_rate & sleep_hours)
+Missing Values (Total),0
+Exact Duplicate Rows,0
+Feature-Space Duplicate Rows,0
+Class Distribution (sl 0..4),"{0: 126, 1: 126, 2: 126, 3: 126, 4: 126}"
+Human Subject IDs Present,No (literature-derived synthetic/derived dataset)
+Timestamps / Longitudinal Order,No

@@ -1,0 +1,21 @@
+Shift_Severity_Delta_Std,Model,Global_NonPersonalized_Acc,Global_NonPersonalized_F1,PAN_Normalized_Acc,PAN_Normalized_F1,Delta_F1_Gain_PctPoints
+0.0,Logistic Regression,1.0,1.0,1.0,1.0,0.0
+0.0,SVM (RBF),1.0,1.0,1.0,1.0,0.0
+0.0,Random Forest,0.9905,0.9905,0.9889,0.9888,-0.16
+0.0,XGBoost,0.9921,0.9921,0.9921,0.9921,0.0
+0.25,Logistic Regression,1.0,1.0,1.0,1.0,0.0
+0.25,SVM (RBF),1.0,1.0,1.0,1.0,0.0
+0.25,Random Forest,0.9635,0.9633,0.9889,0.9888,2.55
+0.25,XGBoost,0.7619,0.748,0.9921,0.9921,24.41
+0.5,Logistic Regression,0.9095,0.9054,1.0,1.0,9.46
+0.5,SVM (RBF),0.9603,0.9604,1.0,1.0,3.96
+0.5,Random Forest,0.8524,0.8497,0.9889,0.9888,13.91
+0.5,XGBoost,0.6063,0.5896,0.9921,0.9921,40.25
+0.75,Logistic Regression,0.8048,0.7951,1.0,1.0,20.49
+0.75,SVM (RBF),0.8571,0.8575,1.0,1.0,14.25
+0.75,Random Forest,0.7222,0.713,0.9889,0.9888,27.58
+0.75,XGBoost,0.5111,0.4907,0.9921,0.9921,50.14
+1.0,Logistic Regression,0.7095,0.6993,1.0,1.0,30.07
+1.0,SVM (RBF),0.7952,0.7941,1.0,1.0,20.59
+1.0,Random Forest,0.6206,0.606,0.9889,0.9888,38.28
+1.0,XGBoost,0.4746,0.4492,0.9921,0.9921,54.29

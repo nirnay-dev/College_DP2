@@ -1,0 +1,4 @@
+Test_Index,True_Class,Predicted_Class,Confidence,Top_3_LIME_Drivers,Natural_Language_Alert
+1,1,1,0.9948,Body Temp (t) > 95.41 (-0.339); 52.60 < Snoring (sr) <= 69.92 (+0.121); 81.30 < REM (rem) <= 89.96 (-0.021),Predicted Medium-Low (1) (p=0.99) driven primarily by: Body Temp (t) > 95.41 and 52.60 < Snoring (sr) <= 69.92.
+7,2,2,0.9948,69.92 < Snoring (sr) <= 91.22 (+0.247); 93.02 < Body Temp (t) <= 95.41 (+0.074); 91.02 < SpO2 (bo) <= 94.12 (-0.014),Predicted Medium (2) (p=0.99) driven primarily by: 69.92 < Snoring (sr) <= 91.22 and 93.02 < Body Temp (t) <= 95.41.
+3,4,4,0.9949,Snoring (sr) > 91.22 (+0.557); Body Temp (t) <= 90.44 (+0.016); SpO2 (bo) <= 88.44 (-0.010),Predicted High (4) (p=0.99) driven primarily by: Snoring (sr) > 91.22 and Body Temp (t) <= 90.44.

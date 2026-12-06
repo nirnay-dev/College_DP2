@@ -1,0 +1,23 @@
+Experiment,Feature_Set,Num_Features,Clean_Accuracy,Clean_Macro_F1,Noisy_a0.5_Accuracy,Noisy_a0.5_Macro_F1
+Single Feature Only,Snoring (sr),1,0.9889,0.9889,0.5508,0.5502
+Single Feature Only,Body Temp (t),1,0.9873,0.9872,0.5683,0.5572
+Single Feature Only,Sleep Hrs (sr.1),1,0.9841,0.9841,0.5587,0.5569
+Single Feature Only,Respiration (rr),1,0.9873,0.9873,0.5762,0.5713
+Single Feature Only,Limb Mov (lm),1,0.9873,0.9873,0.554,0.5447
+Single Feature Only,SpO2 (bo),1,0.9873,0.9872,0.5746,0.5638
+Single Feature Only,REM (rem),1,0.9873,0.9873,0.5413,0.5255
+Single Feature Only,Heart Rate (hr),1,0.9873,0.9873,0.5762,0.5713
+Leave-One-Out (LOFO),All except Snoring (sr),7,0.9921,0.9921,0.5698,0.5648
+Leave-One-Out (LOFO),All except Body Temp (t),7,0.9921,0.9921,0.5635,0.5638
+Leave-One-Out (LOFO),All except Sleep Hrs (sr.1),7,0.9921,0.9921,0.5619,0.5627
+Leave-One-Out (LOFO),All except Respiration (rr),7,0.9921,0.9921,0.5651,0.5641
+Leave-One-Out (LOFO),All except Limb Mov (lm),7,0.9921,0.9921,0.5873,0.5868
+Leave-One-Out (LOFO),All except SpO2 (bo),7,0.9921,0.9921,0.5873,0.5868
+Leave-One-Out (LOFO),All except REM (rem),7,0.9921,0.9921,0.5873,0.5868
+Leave-One-Out (LOFO),All except Heart Rate (hr),7,0.9921,0.9921,0.581,0.5799
+Top-k Progressive,Top-1 SHAP features,1,0.9889,0.9889,0.5508,0.5502
+Top-k Progressive,Top-2 SHAP features,2,0.9921,0.9921,0.5825,0.5779
+Top-k Progressive,Top-3 SHAP features,3,0.9921,0.9921,0.5857,0.5841
+Top-k Progressive,Top-4 SHAP features,4,0.9921,0.9921,0.5556,0.5551
+Top-k Progressive,Top-6 SHAP features,6,0.9921,0.9921,0.5413,0.5394
+Top-k Progressive,Top-8 SHAP features,8,0.9921,0.9921,0.5603,0.5581

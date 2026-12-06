@@ -1,0 +1,9 @@
+Feature,Readable_Label,XGB_Mean_Abs_SHAP,RF_Mean_Abs_SHAP,LGBM_Mean_Abs_SHAP,XGB_Perm_Importance,XGB_Perm_Std,XGB_SHAP_Class_0,XGB_SHAP_Class_1,XGB_SHAP_Class_2,XGB_SHAP_Class_3,XGB_SHAP_Class_4
+snoring_rate,Snoring (sr),2.31905,0.04234,2.70469,0.60621,0.03664,0.02733,2.69225,2.77922,2.83601,3.26043
+body_temp_f,Body Temp (t),0.8942,0.04452,1.95181,0.28159,0.02858,3.27169,0.97415,0.03185,0.16598,0.02733
+sleep_hours,Sleep Hrs (sr.1),0.01638,0.02412,0.0,0.0,0.0,0.0,0.0,0.0,0.08189,0.0
+respiration_rate,Respiration (rr),0.0,0.04542,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+limb_movement,Limb Mov (lm),0.0,0.03572,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+blood_oxygen_spo2,SpO2 (bo),0.0,0.03241,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+eye_movement_rem,REM (rem),0.0,0.04614,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+heart_rate,Heart Rate (hr),0.0,0.04628,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0

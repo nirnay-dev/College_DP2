@@ -1,0 +1,91 @@
+Missing_Rate,Imputer,Model,Accuracy_Mean,Macro_F1_Mean,Macro_F1_Std
+0.0,Median,Logistic Regression,1.0,1.0,0.0
+0.0,Median,SVM (RBF),1.0,1.0,0.0
+0.0,Median,Random Forest,0.9905,0.9905,0.0093
+0.0,Median,XGBoost,0.9921,0.9921,0.0087
+0.0,Median,LightGBM,0.9937,0.9936,0.0093
+0.0,Median,MLP,1.0,1.0,0.0
+0.0,KNN (k=5),Logistic Regression,1.0,1.0,0.0
+0.0,KNN (k=5),SVM (RBF),1.0,1.0,0.0
+0.0,KNN (k=5),Random Forest,0.9905,0.9905,0.0093
+0.0,KNN (k=5),XGBoost,0.9921,0.9921,0.0087
+0.0,KNN (k=5),LightGBM,0.9937,0.9936,0.0093
+0.0,KNN (k=5),MLP,1.0,1.0,0.0
+0.0,Iterative (MICE),Logistic Regression,1.0,1.0,0.0
+0.0,Iterative (MICE),SVM (RBF),1.0,1.0,0.0
+0.0,Iterative (MICE),Random Forest,0.9905,0.9905,0.0093
+0.0,Iterative (MICE),XGBoost,0.9921,0.9921,0.0087
+0.0,Iterative (MICE),LightGBM,0.9937,0.9936,0.0093
+0.0,Iterative (MICE),MLP,1.0,1.0,0.0
+0.1,Median,Logistic Regression,0.9376,0.9373,0.0188
+0.1,Median,SVM (RBF),0.9577,0.9575,0.0184
+0.1,Median,Random Forest,0.9873,0.9874,0.0149
+0.1,Median,XGBoost,0.9169,0.92,0.0209
+0.1,Median,LightGBM,0.9185,0.9213,0.0159
+0.1,Median,MLP,0.9434,0.943,0.0169
+0.1,KNN (k=5),Logistic Regression,1.0,1.0,0.0
+0.1,KNN (k=5),SVM (RBF),1.0,1.0,0.0
+0.1,KNN (k=5),Random Forest,0.9915,0.9916,0.0084
+0.1,KNN (k=5),XGBoost,0.9931,0.9931,0.0081
+0.1,KNN (k=5),LightGBM,0.9947,0.9947,0.0085
+0.1,KNN (k=5),MLP,1.0,1.0,0.0
+0.1,Iterative (MICE),Logistic Regression,0.9937,0.9937,0.0088
+0.1,Iterative (MICE),SVM (RBF),0.9958,0.9958,0.0076
+0.1,Iterative (MICE),Random Forest,0.9894,0.9895,0.0118
+0.1,Iterative (MICE),XGBoost,0.9661,0.9661,0.0115
+0.1,Iterative (MICE),LightGBM,0.9709,0.9707,0.0126
+0.1,Iterative (MICE),MLP,0.9905,0.9905,0.0109
+0.25,Median,Logistic Regression,0.7884,0.7843,0.0262
+0.25,Median,SVM (RBF),0.8074,0.8012,0.0278
+0.25,Median,Random Forest,0.9302,0.9322,0.0249
+0.25,Median,XGBoost,0.7905,0.8039,0.0287
+0.25,Median,LightGBM,0.7878,0.7994,0.0361
+0.25,Median,MLP,0.8312,0.8277,0.0228
+0.25,KNN (k=5),Logistic Regression,1.0,1.0,0.0
+0.25,KNN (k=5),SVM (RBF),1.0,1.0,0.0
+0.25,KNN (k=5),Random Forest,0.9942,0.9942,0.0062
+0.25,KNN (k=5),XGBoost,0.9942,0.9942,0.0061
+0.25,KNN (k=5),LightGBM,0.9947,0.9947,0.0085
+0.25,KNN (k=5),MLP,1.0,1.0,0.0
+0.25,Iterative (MICE),Logistic Regression,0.946,0.9458,0.02
+0.25,Iterative (MICE),SVM (RBF),0.9661,0.9661,0.016
+0.25,Iterative (MICE),Random Forest,0.9762,0.9764,0.0159
+0.25,Iterative (MICE),XGBoost,0.8868,0.8874,0.0272
+0.25,Iterative (MICE),LightGBM,0.8947,0.8947,0.0189
+0.25,Iterative (MICE),MLP,0.936,0.9357,0.0233
+0.4,Median,Logistic Regression,0.6275,0.6103,0.0451
+0.4,Median,SVM (RBF),0.6069,0.5711,0.0414
+0.4,Median,Random Forest,0.7677,0.7858,0.0352
+0.4,Median,XGBoost,0.6608,0.6824,0.0373
+0.4,Median,LightGBM,0.6534,0.6676,0.0391
+0.4,Median,MLP,0.6889,0.6805,0.0326
+0.4,KNN (k=5),Logistic Regression,0.9995,0.9995,0.002
+0.4,KNN (k=5),SVM (RBF),0.9995,0.9995,0.002
+0.4,KNN (k=5),Random Forest,0.9968,0.9968,0.0057
+0.4,KNN (k=5),XGBoost,0.9947,0.9947,0.0056
+0.4,KNN (k=5),LightGBM,0.9952,0.9952,0.0076
+0.4,KNN (k=5),MLP,0.9995,0.9995,0.002
+0.4,Iterative (MICE),Logistic Regression,0.8608,0.8592,0.0168
+0.4,Iterative (MICE),SVM (RBF),0.8931,0.8923,0.0286
+0.4,Iterative (MICE),Random Forest,0.928,0.9296,0.0273
+0.4,Iterative (MICE),XGBoost,0.773,0.7741,0.0406
+0.4,Iterative (MICE),LightGBM,0.7899,0.7875,0.032
+0.4,Iterative (MICE),MLP,0.8577,0.8555,0.0243
+0.5,Median,Logistic Regression,0.5206,0.4908,0.0381
+0.5,Median,SVM (RBF),0.4873,0.4278,0.0429
+0.5,Median,Random Forest,0.6095,0.6352,0.0421
+0.5,Median,XGBoost,0.573,0.5934,0.0376
+0.5,Median,LightGBM,0.5751,0.5851,0.0406
+0.5,Median,MLP,0.5937,0.5805,0.0334
+0.5,KNN (k=5),Logistic Regression,0.9952,0.9953,0.0075
+0.5,KNN (k=5),SVM (RBF),0.9958,0.9958,0.007
+0.5,KNN (k=5),Random Forest,0.9947,0.9947,0.0074
+0.5,KNN (k=5),XGBoost,0.9921,0.9921,0.0087
+0.5,KNN (k=5),LightGBM,0.9915,0.9915,0.0102
+0.5,KNN (k=5),MLP,0.9952,0.9953,0.0075
+0.5,Iterative (MICE),Logistic Regression,0.7735,0.7675,0.0311
+0.5,Iterative (MICE),SVM (RBF),0.8016,0.7968,0.038
+0.5,Iterative (MICE),Random Forest,0.8497,0.8549,0.0284
+0.5,Iterative (MICE),XGBoost,0.6899,0.6914,0.04
+0.5,Iterative (MICE),LightGBM,0.7048,0.7005,0.0403
+0.5,Iterative (MICE),MLP,0.7915,0.7863,0.0258
